@@ -1,7 +1,3 @@
-Perfect 💡 README.md ko ekdum **GitHub landing page** jaisa polish karte hain. Matlab jo banda tere repo pe aaye, usse 2 min me pura workflow samajh aa jaye. Charts ka screenshot bhi highlight karne ki jagah rakhenge.
-
----
-
 # 🛒 Online Store Sales Dashboard
 
 ## 📖 Overview
